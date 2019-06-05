@@ -118,7 +118,7 @@ Default options for all adapters:
 For more details on the options for each adapter, visit the adapter repository wiki. To see the complete list of adapters, click [here](https://github.com/andreluizsecco/XLogger/wiki#adapters).
 
 
-### Writing with LoggerHub
+### Writing logs with LoggerHub
 
 When using LoggerHub, you will be writing simultaneously to all adapters that have been registered. To do this, use the ```ILoggerHub``` interface.
 
@@ -141,7 +141,7 @@ public class HomeController : Controller
 }
 ```
 
-### Writing with specific adapter
+### Writing logs with specific adapter
 
 For example, if you want to write to the Console adapter only, use the ```IConsoleLogger``` interface. For the MongoDB adapter, use the ```IMongoDBLogger``` interface, and so on.
 
