@@ -112,8 +112,8 @@ Default options for all adapters:
 
 | Option | Description |
 | ------ | ----------- |
-| LogLevel | Specifies the minimum level to log. Default is Information level. |
-| OnDemand | Defines whether the adapter will work only on demand (true) or will work also integrated with the ASP.NET Core logging pipeline (false). Default is false. |
+| **LogLevel** | Specifies the minimum level to log. Default is Information level. |
+| **OnDemand** | Defines whether the adapter will work only on demand (true) or will work also integrated with the ASP.NET Core logging pipeline (false). Default is false. |
 
 For more details on the options for each adapter, visit the adapter repository wiki. To see the complete list of adapters, click [here](https://github.com/andreluizsecco/XLogger/wiki#adapters).
 
