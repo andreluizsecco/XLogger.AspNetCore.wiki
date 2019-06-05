@@ -102,6 +102,22 @@ public class Startup
 
 In both ways, XLogger structures will be injected and can be retrieved by dependency injection.
 
+XLogger will be automatically added to the ASP.NET Core logging pipeline, logging events based on the default options for each adapter.
+
+### Adapter Options
+
+Each adapter has its own options that can be configured individually.
+
+Default options for all adapters:
+
+| Option | Description |
+| ------ | ----------- |
+| LogLevel | Specifies the minimum level to log. Default is Information level. |
+| OnDemand | Defines whether the adapter will work only on demand (true) or will work also integrated with the ASP.NET Core logging pipeline (false). Default is false. |
+
+For more details on the options for each adapter, visit the adapter repository wiki. To see the complete list of adapters, click [here](https://github.com/andreluizsecco/XLogger/wiki#adapters).
+
+
 ### Writing with LoggerHub
 
 When using LoggerHub, you will be writing simultaneously to all adapters that have been registered. To do this, use the ```ILoggerHub``` interface.
