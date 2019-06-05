@@ -1,6 +1,5 @@
-### Welcome to the XLogger.AspNetCore wiki!
-
-#### XLogger integration for ASP.NET Core
+## What is XLogger?
+XLogger.AspNetCore is an extension to facilitate the use of XLogger in ASP.NET Core, not only through extension methods but also by integrating with the native ASP.NET Core Logging API.
 
 ## How to Use
 Check the our Wiki: [https://github.com/andreluizsecco/XLogger.AspNetCore/wiki/get-started](https://github.com/andreluizsecco/XLogger.AspNetCore/wiki/get-started)
