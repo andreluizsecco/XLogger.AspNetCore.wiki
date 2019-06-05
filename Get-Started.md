@@ -56,8 +56,8 @@ public class Program
 	    .UseStartup<Startup>()
 	    .UseXLogger(options => 
 	    {
-		    options.AddConsole();
-		    options.AddMongoDB();
+	        options.AddConsole();
+		options.AddMongoDB();
 	    });
 }
 ```
@@ -77,7 +77,7 @@ public class Startup
 {
     public void ConfigureServices(IServiceCollection services)
     {
-	    services.AddXLogger(options => options.AddConsole());
+        services.AddXLogger(options => options.AddConsole());
     }
 }
 ```
